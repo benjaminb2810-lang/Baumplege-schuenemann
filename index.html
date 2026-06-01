@@ -1,0 +1,199 @@
+<!DOCTYPE html>
+<html lang="de">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Baumpflege Schünemann | Demo-Webseite</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800;900&family=Fraunces:opsz,wght@9..144,700;9..144,800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <header class="site-header">
+    <a class="brand" href="#top" aria-label="Baumpflege Schünemann Startseite">
+      <span class="brand-tree" aria-hidden="true"></span>
+      <span>
+        <strong>Baumpflege Schünemann</strong>
+        <small>Staatl. geprüfter Forsttechniker</small>
+      </span>
+    </a>
+    <nav aria-label="Hauptnavigation">
+      <a href="#leistungen">Leistungen</a>
+      <a href="#galerie">Bilder</a>
+      <a href="#bewertungen">Bewertungen</a>
+      <a href="#kontakt">Kontakt</a>
+    </nav>
+    <a class="header-call" href="tel:+498144989019">Anrufen</a>
+  </header>
+
+  <main id="top">
+    <section class="hero">
+      <div class="hero-copy reveal">
+        <p class="eyebrow" data-bind="hero.eyebrow">Baumpflege in Grafrath und Umgebung</p>
+        <h1 data-bind="hero.title">Fachgerechte Baumpflege mit Erfahrung, Sicherheit und Blick für Natur.</h1>
+        <p data-bind="hero.text">Als ausgebildeter Baumpfleger, zertifizierter Baumkontrolleur und staatlich geprüfter Forsttechniker unterstützt Wolfgang Schünemann private Kunden, Hausverwaltungen, Städte und Gemeinden rund um Baum, Garten und Verkehrssicherheit.</p>
+        <div class="hero-actions">
+          <a class="primary-button" href="#kontakt">Anfrage starten</a>
+          <a class="secondary-button" href="#leistungen">Leistungen ansehen</a>
+        </div>
+      </div>
+      <div class="hero-card reveal">
+        <div class="hero-image" role="img" aria-label="Baumpflege im grünen Umfeld">
+          <span>hier könnten Ihre Bilder sein</span>
+        </div>
+        <div class="quick-contact">
+          <strong>Wolfgang Schünemann</strong>
+          <span>Schloßbergstraße 9, 82284 Grafrath</span>
+          <a href="mailto:info@baumpflege-schuenemann.de">info@baumpflege-schuenemann.de</a>
+        </div>
+      </div>
+    </section>
+
+    <section class="stats-strip reveal" id="zahlen" aria-label="Kennzahlen">
+      <div><strong>30+</strong><span>Jahre Berufserfahrung</span></div>
+      <div><strong>FFB · LL · STA · M · DAH</strong><span>Regionale Einsatzgebiete</span></div>
+      <div><strong>5,00 / 5</strong><span>Google-Bewertung laut ProvenExpert</span></div>
+    </section>
+
+    <section class="section-block" id="leistungen">
+      <div class="section-heading reveal">
+        <p class="eyebrow">Leistungen</p>
+        <h2>Alles rund um Baum, Garten und Verkehrssicherheit.</h2>
+        <p>Die Inhalte basieren auf öffentlich zugänglichen Informationen der bestehenden Website und Branchenprofile.</p>
+      </div>
+      <div class="services-grid" id="servicesGrid"></div>
+    </section>
+
+    <section class="open-layout">
+      <div class="open-copy reveal">
+        <p class="eyebrow">Arbeitsweise</p>
+        <h2>Schonend, sicher und passend zum Standort.</h2>
+        <p>Je nach Baum, Gelände und Aufgabe kommen baumschonende Seilklettertechnik oder Hebebühnen zum Einsatz. Bei Fällungen werden Genehmigungen, Straßensperrungen, Entsorgung und auf Wunsch auch Ersatzpflanzungen mitgedacht.</p>
+      </div>
+      <div class="process-list reveal">
+        <div><span>01</span><strong>Vor-Ort-Begutachtung</strong><p>Baumzustand, Umfeld, Sicherheit und gewünschtes Ziel klären.</p></div>
+        <div><span>02</span><strong>Fachgerechte Ausführung</strong><p>Pflege, Kontrolle, Fällung oder Gartenpflege mit passender Technik.</p></div>
+        <div><span>03</span><strong>Saubere Übergabe</strong><p>Entsorgung, Hinweise zur Pflege und transparente Kommunikation.</p></div>
+      </div>
+    </section>
+
+    <section class="section-block" id="galerie">
+      <div class="section-heading reveal">
+        <p class="eyebrow">Bildwelt</p>
+        <h2>Offen, natürlich und regional.</h2>
+      </div>
+      <div class="gallery-grid" id="galleryGrid"></div>
+    </section>
+
+    <section class="review-map-grid" id="bewertungen">
+      <div class="review-card reveal">
+        <p class="eyebrow">Google Review</p>
+        <div class="stars" aria-label="5 von 5 Sternen">★★★★★</div>
+        <h2>5,00 von 5</h2>
+        <p>Öffentlich einsehbarer Bewertungsstand: 1 Bewertung auf Google Maps laut ProvenExpert. Für ein echtes Live-Google-Review-Widget wird später Zugriff auf das Google-Unternehmensprofil oder eine passende API-Lösung benötigt.</p>
+        <a href="https://www.google.com/maps/search/?api=1&query=Baumpflege%20Sch%C3%BCnemann%20Schlo%C3%9Fbergstra%C3%9Fe%209%2082284%20Grafrath" target="_blank" rel="noopener">Google-Profil öffnen</a>
+      </div>
+      <div class="social-card reveal">
+        <p class="eyebrow">Social Media</p>
+        <h2>Bereit für Instagram & Facebook.</h2>
+        <p>Bei der Recherche wurde kein eindeutig zuordenbarer Social-Media-Kanal gefunden. Dieser Bereich ist vorbereitet und kann später durch einen Instagram-Feed, Facebook-Page-Plugin oder aktuelle Projektbilder ersetzt werden.</p>
+      </div>
+    </section>
+
+    <section class="map-section" id="kontakt">
+      <div class="contact-panel reveal">
+        <p class="eyebrow">Kontakt</p>
+        <h2>Direkt in Grafrath erreichbar.</h2>
+        <address>
+          <strong>Wolfgang Schünemann</strong><br>
+          Staatl. geprüfter Forsttechniker<br>
+          Schloßbergstraße 9<br>
+          82284 Grafrath
+        </address>
+        <div class="contact-links">
+          <a href="tel:+498144989019">08144 - 98 90 19</a>
+          <a href="tel:+491728217314">0172 - 82 17 314</a>
+          <a href="mailto:info@baumpflege-schuenemann.de">info@baumpflege-schuenemann.de</a>
+        </div>
+      </div>
+      <iframe
+        class="map-frame reveal"
+        title="Google Maps Standort Baumpflege Schünemann"
+        loading="lazy"
+        referrerpolicy="no-referrer-when-downgrade"
+        src="https://www.google.com/maps?q=Schlo%C3%9Fbergstra%C3%9Fe%209%2C%2082284%20Grafrath&output=embed">
+      </iframe>
+    </section>
+  </main>
+
+  <footer>
+    <span>Demo-Webseite für Baumpflege Schünemann</span>
+    <span>Inhalte aus öffentlich zugänglichen Quellen recherchiert.</span>
+  </footer>
+
+  <script>
+    const fallbackData = {
+      services: [
+        { title: "Baumpflege & Verkehrssicherheit", text: "Kronenpflege, Totholzbeseitigung, Lichtraumprofil und Kronensicherung.", items: ["Kronenpflege", "Totholzbeseitigung", "Lichtraumprofil", "Kronensicherung"] },
+        { title: "Baumfällung", text: "Fällungen, Genehmigungen, Entsorgung und Ersatzpflanzung.", items: ["Problembaumfällung", "Entsorgung", "Genehmigungen", "Ersatzpflanzung"] },
+        { title: "Baumkontrolle", text: "Baumkontrolle mit Blick auf Verkehrssicherheit und Vitalität.", items: ["Sichtkontrolle", "Vitalitätsprüfung", "Dokumentation", "Empfehlung"] },
+        { title: "Grünflächen- & Gartenpflege", text: "Hecken-, Strauch- und Obstbaumschnitt sowie Häckselarbeiten.", items: ["Heckenschnitt", "Strauchschnitt", "Häckselarbeiten", "Obstbaumschnitt"] }
+      ],
+      gallery: [
+        { src: "https://images.unsplash.com/photo-1513836279014-a89f7a76ae86?auto=format&fit=crop&w=1200&q=80", alt: "Wald", caption: "hier könnten Ihre Bilder sein" },
+        { src: "https://images.unsplash.com/photo-1542601906990-b4d3fb778b09?auto=format&fit=crop&w=1200&q=80", alt: "Baumkrone", caption: "hier könnten Ihre Bilder sein" },
+        { src: "https://images.unsplash.com/photo-1501004318641-b39e6451bec6?auto=format&fit=crop&w=1200&q=80", alt: "Pflanzen", caption: "hier könnten Ihre Bilder sein" }
+      ]
+    };
+
+    async function getData() {
+      try {
+        const response = await fetch("site-data.json", { cache: "no-store" });
+        if (!response.ok) throw new Error("Keine JSON-Daten");
+        return await response.json();
+      } catch {
+        return fallbackData;
+      }
+    }
+
+    function renderServices(services) {
+      document.querySelector("#servicesGrid").innerHTML = services.map((service, index) => `
+        <article class="service-card reveal" style="--delay:${index * 80}ms">
+          <span class="service-number">0${index + 1}</span>
+          <h3>${service.title}</h3>
+          <p>${service.text}</p>
+          <ul>${service.items.map(item => `<li>${item}</li>`).join("")}</ul>
+        </article>
+      `).join("");
+    }
+
+    function renderGallery(gallery) {
+      document.querySelector("#galleryGrid").innerHTML = gallery.map((image) => `
+        <figure class="gallery-card reveal">
+          <img src="${image.src}" alt="${image.alt}" loading="lazy">
+          <figcaption>${image.caption}</figcaption>
+        </figure>
+      `).join("");
+    }
+
+    function setupReveal() {
+      const observer = new IntersectionObserver((entries) => {
+        entries.forEach((entry) => {
+          if (entry.isIntersecting) {
+            entry.target.classList.add("visible");
+            observer.unobserve(entry.target);
+          }
+        });
+      }, { threshold: 0.12 });
+      document.querySelectorAll(".reveal").forEach((el) => observer.observe(el));
+    }
+
+    getData().then((data) => {
+      renderServices(data.services);
+      renderGallery(data.gallery);
+      setupReveal();
+    });
+  </script>
+</body>
+</html>

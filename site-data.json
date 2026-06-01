@@ -1,0 +1,78 @@
+{
+  "business": {
+    "name": "Baumpflege Schünemann",
+    "claim": "Staatlich geprüfter Forsttechniker",
+    "owner": "Wolfgang Schünemann",
+    "address": "Schloßbergstraße 9, 82284 Grafrath",
+    "phone": "08144 - 98 90 19",
+    "fax": "08144 - 99 67 13",
+    "mobile": "0172 - 82 17 314",
+    "email": "info@baumpflege-schuenemann.de",
+    "website": "https://www.baumpflege-schuenemann.de/",
+    "areas": ["Fürstenfeldbruck", "Landsberg am Lech", "Starnberg", "München", "Dachau"]
+  },
+  "hero": {
+    "eyebrow": "Baumpflege in Grafrath und Umgebung",
+    "title": "Fachgerechte Baumpflege mit Erfahrung, Sicherheit und Blick für Natur.",
+    "text": "Als ausgebildeter Baumpfleger, zertifizierter Baumkontrolleur und staatlich geprüfter Forsttechniker unterstützt Wolfgang Schünemann private Kunden, Hausverwaltungen, Städte und Gemeinden rund um Baum, Garten und Verkehrssicherheit."
+  },
+  "stats": [
+    { "value": "30+", "label": "Jahre Berufserfahrung" },
+    { "value": "5", "label": "Landkreise im Einsatzgebiet" },
+    { "value": "5,0", "label": "Google-Bewertung laut ProvenExpert" }
+  ],
+  "services": [
+    {
+      "title": "Baumpflege & Verkehrssicherheit",
+      "text": "Kronenpflegeschnitte, Totholzbeseitigung, Lichtraumprofilschnitt, Kroneneinkürzung und Kronenauslichtung nach den technischen Richtlinien der Baumpflege.",
+      "items": ["Kronenpflege", "Totholzbeseitigung", "Lichtraumprofil", "Kronensicherung"]
+    },
+    {
+      "title": "Baumfällung",
+      "text": "Fällungen an schwierigen Standorten, Unterstützung bei Fällgenehmigungen oder Straßensperrungen sowie fachgerechte Entsorgung.",
+      "items": ["Problembaumfällung", "Entsorgung", "Genehmigungen", "Ersatzpflanzung"]
+    },
+    {
+      "title": "Baumkontrolle",
+      "text": "Begutachtung von Bäumen auf Verkehrssicherheit und Vitalität durch einen zertifizierten Baumkontrolleur.",
+      "items": ["Sichtkontrolle", "Vitalitätsprüfung", "Dokumentation", "Handlungsempfehlung"]
+    },
+    {
+      "title": "Grünflächen- & Gartenpflege",
+      "text": "Pflege von privaten Gärten und öffentlichen Grünflächen mit Hecken-, Strauch- und Obstbaumschnitt sowie Häckselarbeiten.",
+      "items": ["Heckenschnitt", "Strauchschnitt", "Häckselarbeiten", "Obstbaumschnitt"]
+    }
+  ],
+  "gallery": [
+    {
+      "src": "https://images.unsplash.com/photo-1513836279014-a89f7a76ae86?auto=format&fit=crop&w=1200&q=80",
+      "alt": "Wald mit hohen Bäumen",
+      "caption": "hier könnten Ihre Bilder sein"
+    },
+    {
+      "src": "https://images.unsplash.com/photo-1542601906990-b4d3fb778b09?auto=format&fit=crop&w=1200&q=80",
+      "alt": "Baumkrone im Sonnenlicht",
+      "caption": "hier könnten Ihre Bilder sein"
+    },
+    {
+      "src": "https://images.unsplash.com/photo-1501004318641-b39e6451bec6?auto=format&fit=crop&w=1200&q=80",
+      "alt": "Grüne Pflanzen und Gartenstruktur",
+      "caption": "hier könnten Ihre Bilder sein"
+    }
+  ],
+  "review": {
+    "rating": "5,00 von 5",
+    "source": "Google Maps laut ProvenExpert",
+    "count": "1 Bewertung",
+    "text": "Öffentlich einsehbarer Bewertungsstand: 5,00 von 5 bei einer Google-Maps-Bewertung. Ein direktes Google-Review-Widget kann später mit passendem Google-Business-/API-Zugriff ergänzt werden."
+  },
+  "sources": [
+    "https://www.baumpflege-schuenemann.de/",
+    "https://www.baumpflege-schuenemann.de/baumpflege",
+    "https://www.baumpflege-schuenemann.de/baumfaellung",
+    "https://www.baumpflege-schuenemann.de/baumkontrolle",
+    "https://www.baumpflege-schuenemann.de/gruenflaechenpflege",
+    "https://www.baumpflege-schuenemann.de/kontakt",
+    "https://www.provenexpert.com/de-de/wolfgang-schuenemann-grafrath/"
+  ]
+}
